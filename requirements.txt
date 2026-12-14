@@ -1,0 +1,2 @@
+# Text Check uses only the Python standard library, so there is nothing to install.
+# This file exists so hosts such as Render detect the Python runtime.
