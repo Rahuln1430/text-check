@@ -6,9 +6,10 @@ It is a text check, not a clinical assessment or a final judgement.
 from __future__ import annotations
 
 import math
-def risk_percent(weighted_hits:float)->int:
-    # 0 hits ->0%,3 points -> ~63%,6 point -> ~86%
-    return round(100*(1-math.exp(-weighted_hits/3)))
+
+def risk_percent(weighted_hits: float) -> int:
+    # 0 hits -> 0%, 3 points -> ~63%, 6 points -> ~86%
+    return round(100 * (1 - math.exp(-weighted_hits / 3)))
 import re
 from dataclasses import dataclass, field
 from functools import lru_cache
