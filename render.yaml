@@ -1,0 +1,14 @@
+# Render blueprint for Text Check.
+# In Render: New > Blueprint, pick this repository, then Apply.
+services:
+  - type: web
+    name: text-check
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    # The app reads the PORT variable that Render sets.
+    startCommand: "python3 app.py"
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.3"
